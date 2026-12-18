@@ -1,0 +1,11 @@
+{
+  "allow": [
+    "search_catalog",
+    "get_fan_profile",
+    "create_segment",
+    "send_push"
+  ],
+  "approval": [
+    "send_push"
+  ]
+}

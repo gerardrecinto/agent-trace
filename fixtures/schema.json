@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "required": [
+    "segment",
+    "size",
+    "action"
+  ],
+  "properties": {
+    "segment": {
+      "type": "string"
+    },
+    "size": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "none",
+        "send_push"
+      ]
+    }
+  }
+}
