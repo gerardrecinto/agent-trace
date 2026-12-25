@@ -32,7 +32,7 @@ python -m pytest -q
 AGENT_TRACE_SEED=1 uvicorn app.main:app --port 8000
 ```
 
-UI (Node 20+), pointed at the API:
+UI (Node 20.19+ or 22.12+), pointed at the API:
 
 ```bash
 cd web
